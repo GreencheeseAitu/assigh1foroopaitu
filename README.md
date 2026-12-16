@@ -16,4 +16,18 @@ General explanation of the code:
   2) Saving before ensures that newly microbes which are added to the end of the array starting at index before are not processed during the exact same tick in which they were born.
   3) When I first ran Main and printed a microbe object with println, the console output unreadable memory hashes like "Microbe@skibidi283818892" instead of the microbe's stats. Coming from Python and C++, I had accidentally written the method name in lowercase as "public String tostring()", and without "@Override", the compiler treated it as a brand-new method instead of replacing "Object.toString()". After looking up how Java handles string conversion, I fixed the capitalization to "toString()" and added the "@Override" annotation so the compiler catches any naming typos automatically.
  
-  4) On docs will be screenshots bout results
+  4) On "results' will be results //ofc
+ 
+  How to Compile and Run:
+
+ - Open your terminal in the project root directory and run the following commands:
+
+
+ - Compile the source files
+ - javac -d out src/*.java
+
+ - Run the main simulation
+ - java -cp out Main
+
+ - Run the unit tests
+ - java -cp out PetriTests
