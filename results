@@ -1,0 +1,159 @@
+= = FROM MAIN.JAVA = =
+=== Lab-1 | Tick: 0 | Alive: 6/6 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 50 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 75 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 65 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 50 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 40 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 60 | size: 2.0 | alive< - - -
+=== Lab-1 | Tick: 1 | Alive: 8/8 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 72 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 48 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 42 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 73 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 54 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 79 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 48 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 42 | size: 1.5 | alive< - - -
+Tick summary -> New: 2, Who dead: 0
+
+=== Lab-1 | Tick: 2 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 47 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 70 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 62 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 48 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 68 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 47 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 70 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 62 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 47 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 48 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 47 | size: 2.0 | alive< - - -
+Tick summary -> New: 3, Who dead: 0
+
+=== Lab-1 | Tick: 3 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 44 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 67 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 57 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 46 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 57 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 41 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 67 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 57 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 44 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 46 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 41 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 0
+
+=== Lab-1 | Tick: 4 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 41 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 64 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 52 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 44 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 46 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 35 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 64 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 52 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 41 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 44 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 35 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 0
+
+=== Lab-1 | Tick: 5 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 38 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 61 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 47 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 42 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 35 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 29 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 61 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 47 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 38 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 42 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 29 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 0
+
+=== Lab-1 | Tick: 6 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 35 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 58 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 42 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 40 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 24 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 23 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 58 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 42 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 35 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 40 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 23 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 0
+
+=== Lab-1 | Tick: 7 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 32 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 55 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 37 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 38 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 13 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 17 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 55 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 37 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 32 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 38 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 17 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 0
+
+=== Lab-1 | Tick: 8 | Alive: 11/11 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 29 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 52 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 32 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 36 | size: 0.5 | alive< - - -
+  -  - - - >Omicron (Chtuluhar) | gen: 1 | energy: 2 | size: 3.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 11 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 52 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 32 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 29 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 36 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 11 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 0
+
+=== Lab-1 | Tick: 9 | Alive: 10/10 (Max: 15) ===
+  -  - - - >microbe (unknown) | gen: 1 | energy: 26 | size: 1.0 | alive< - - -
+  -  - - - >Greencheese (Human) | gen: 1 | energy: 49 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom (Human) | gen: 1 | energy: 27 | size: 1.5 | alive< - - -
+  -  - - - >Psi (Absolute) | gen: 1 | energy: 34 | size: 0.5 | alive< - - -
+  -  - - - >Jeff (Skibidi toilet) | gen: 1 | energy: 5 | size: 2.0 | alive< - - -
+  -  - - - >Greencheese-g2 (Human) | gen: 2 | energy: 49 | size: 1.0 | alive< - - -
+  -  - - - >Tsargrom-g2 (Human) | gen: 2 | energy: 27 | size: 1.5 | alive< - - -
+  -  - - - >microbe-g2 (unknown) | gen: 2 | energy: 26 | size: 1.0 | alive< - - -
+  -  - - - >Psi-g2 (Absolute) | gen: 2 | energy: 34 | size: 0.5 | alive< - - -
+  -  - - - >Jeff-g2 (Skibidi toilet) | gen: 2 | energy: 5 | size: 2.0 | alive< - - -
+Tick summary -> New: 0, Who dead: 1
+
+Final state: Lab-1: 10/15 slots used, 10 alive, avg energy: 28,2
+Strongest survivor:  - - - >Greencheese (Human) | gen: 1 | energy: 49 | size: 1.0 | alive< - - -
+Average energy: 28.2
+
+
+
+
+
+
+
+
+= = FROM "PETRITEST.JAJA" = = 
+
+PASS eat adds food properly
+PASS metabolism calculates ceil
+PASS division works and splits energy
+PASS daughter name has generation suffix
+PASS 0 energy is still alive initially
+PASS 0 energy dies after live()
+PASS canDivide is true at 80 energy
+PASS energy cannot go over 100
+PASS wrong constructor values use defaults
+PASS setName ignores spaces
+PASS setSize ignores NaN and big numbers
+PASS huge food value does not overflow
+PASS invalid dish gets default values
+PASS tick creates 1 child and 1 dies
+PASS removeDead cleans dead microbe and shifts array
+Passed: 15, Failed: 0
